@@ -1,0 +1,19 @@
+{
+  "name": "spectral-plot",
+  "label": "EMIT Spectral plotting",
+  "dependency": "jimu-arcgis",
+  "type": "widget",
+  "version": "1.9.0",
+  "exbVersion": "1.9.0",
+  "author": "Mustafa Kemal Emil, Venkatesh Kattamuri",
+  "description": "This is a widget to plot spectral signatures from EMIT image services and USGS spectral libraries",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 500,
+    "height": 900
+  }
+}
